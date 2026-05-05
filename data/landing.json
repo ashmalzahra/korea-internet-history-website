@@ -1,0 +1,73 @@
+{
+  "headline": "South Korea’s Internet Evolution: 2004–2025",
+  "subheading": "From the world’s highest broadband penetration to nationwide 5G and smart cities.",
+  "heroImage": "images/seoul-skyline.jpg",
+  "heroCredit": "Wikimedia Commons (CC BY-SA)",
+  "ctas": [
+    { "label": "Broadband to LTE (2004–2013)", "href": "index.html?page=broadband-to-lte" },
+    { "label": "LTE to 5G (2013–2019)", "href": "index.html?page=lte-to-5g" },
+    { "label": "5G & Public Connectivity (2019–2025)", "href": "index.html?page=5g-smart-connectivity" }
+  ],
+  "stats": [
+    { "title": "Internet Users (% of population)", "value": "97.4%", "year": "2023", "note": "" },
+    { "title": "Mobile Subscriptions (per 100 people)", "value": "162.1", "year": "2023", "note": "" },
+    { "title": "Population", "value": "51,751,065", "year": "2024", "note": "" }
+  ],
+  "eras": [
+    {
+      "years": "2004–2013",
+      "title": "Broadband → LTE",
+      "alt": "PC-bang interior during broadband era",
+      "blurb": "By 2004, South Korea had the highest broadband penetration among OECD countries. PC‑bang culture and early government‑led fibre investments laid the groundwork for mass smartphone adoption and LTE coverage reaching ~99% by 2013.",
+      "fact1": "2004: Among the world’s highest broadband penetration.",
+      "fact2": "2009: iPhone 3GS arrival sparks mass smartphone adoption.",
+      "fact3": "2011–2013: LTE launches and scales to ~99% population coverage.",
+      "img": "images/PC-bang-SK.jpg",
+      "credit": "Wikimedia Commons (CC BY-SA)",
+      "href": "index.html?page=broadband-to-lte"
+    },
+    {
+      "years": "2013–2019",
+      "title": "LTE Peak → 5G",
+      "alt": "Commuters using smartphones on Seoul subway",
+      "blurb": "During LTE’s peak, South Korea led global speed and availability rankings. Trials for 5G began during the 2018 PyeongChang Olympics, leading to the first nationwide commercial 5G launch in April 2019.",
+      "fact1": "2014–2016: #1 in LTE speed/availability (multiple reports).",
+      "fact2": "2018: 5G trials showcased during the Winter Olympics.",
+      "fact3": "2019: First nationwide commercial 5G launch.",
+      "img": "images/on-the-go.jpg",
+      "credit": "Photo by Elle Morre on Unsplash",
+      "href": "index.html?page=lte-to-5g"
+    },
+    {
+      "years": "2019–2025",
+      "title": "5G & Public Connectivity",
+      "alt": "Smart pole integrating 5G/WiFi/CCTV/IoT",
+      "blurb": "5G underpins Seoul’s public Wi‑Fi expansion, smart poles, and IoT traffic systems. By 2025, the government aims for full integration of 5G into urban infrastructure.",
+      "fact1": "Seoul’s citywide Wi‑Fi buildout improves free access.",
+      "fact2": "Smart poles integrate 5G, Wi‑Fi, CCTV and sensors.",
+      "fact3": "By 2025: full 5G integration target for urban services.",
+      "img": "images/5g-sk-telecom.jpg",
+      "credit": "Wikimedia Commons (CC BY SA 3.0)",
+      "href": "index.html?page=5g-smart-connectivity"
+    }
+  ],
+  "timeline": [
+    { "year": 2004, "label": "Broadband among highest globally" },
+    { "year": 2009, "label": "iPhone 3GS launches in Korea" },
+    { "year": 2011, "label": "LTE commercial in Seoul" },
+    { "year": 2013, "label": "LTE reaches ~99% coverage" },
+    { "year": 2014, "label": "LTE‑A (Advanced) rollout" },
+    { "year": 2016, "label": "#1 globally in LTE speed" },
+    { "year": 2018, "label": "5G trials at PyeongChang" },
+    { "year": 2019, "label": "First nationwide 5G launch" },
+    { "year": 2022, "label": "Target citywide public Wi‑Fi" },
+    { "year": 2025, "label": "Full 5G urban integration (target)" }
+  ],
+  "numbers": [
+    { "n": "≈70% households", "caption": "Broadband penetration (mid‑2000s)" },
+    { "n": "99% coverage", "caption": "LTE population coverage (2013)" },
+    { "n": "#1 LTE speed", "caption": "Global ranking (mid‑2010s)" },
+    { "n": "2019", "caption": "First nationwide 5G" },
+    { "n": "2025 target", "caption": "Full 5G smart city integration" }
+  ]
+}

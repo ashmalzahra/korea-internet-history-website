@@ -1,0 +1,171 @@
+<section class="hero" style="background-image:url('{{heroImage}}')">
+  <div class="overlay">
+    <div class="wrap hero-text">
+      <h1>Broadband → LTE (2004–2013)</h1>
+      <p class="sub prose">{{intro}}</p>
+      <div class="credit">{{heroCredit}}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Setting the Stage: Broadband Dominance (2004–2008)</h2>
+    <p class="prose">{{s1_p1}}</p>
+    <p class="prose">{{s1_p2}}</p>
+    <p class="prose">{{s1_p3}}</p>
+    <p class="prose">{{s1_p4}}</p>
+
+    <div class="legend">
+      <span class="key key--fixed"></span> Fixed broadband (per 100 people)
+      <span class="spacer"></span>
+      <span class="key key--mobile"></span> Mobile subscriptions (per 100 people)
+    </div>
+
+    <ul class="bars">
+      {{#each s1_rows}}
+      <li class="barrow">
+        <div class="barrow__label">{{year}}</div>
+        <div class="barrow__track">
+          <meter class="mtr mtr--fixed" min="0" max="100" value="{{fixedPct}}"></meter>
+          <meter class="mtr mtr--mobile" min="0" max="120" value="{{mobilePct}}"></meter>
+        </div>
+        <div class="barrow__notes">
+          <span class="pill pill--fixed">Fixed: {{fixedVal}}</span>
+          <span class="pill pill--mobile">Mobile: {{mobileVal}}</span>
+        </div>
+      </li>
+
+      {{/each}}
+    </ul>
+
+    <figure class="img-frame">
+      <img src="{{s1_photo_src}}" alt="{{s1_photo_alt}}">
+      <figcaption class="credit">{{s1_photo_credit}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Mobile Internet Emerges (2008–2010)</h2>
+    <p class="prose">{{s2_p1}}</p>
+    <p class="prose">{{s2_p2}}</p>
+    <p class="prose">{{s2_p3}}</p>
+    <p class="prose"><strong>Cultural angle:</strong> {{s2_culture1}}</p>
+    <p class="prose">{{s2_culture2}}</p>
+
+    <div class="rt" id="s2-timeline">
+      <div class="rt-axis"></div>
+      {{#each s2_timeline}}
+      <div class="rt-item">
+        <div class="rt-badge">{{year}}</div>
+        <div class="rt-card">
+          <div class="rt-title">{{title}}</div>
+          <div class="rt-desc small">{{desc}}</div>
+        </div>
+      </div>
+      {{/each}}
+    </div>
+
+
+    <div class="transit-map">
+      <div class="tm-head">
+        <div class="tm-title">Public Wi-Fi rollout in Seoul transit (2009–2010)</div>
+        <div class="tm-explain small">
+          <strong>pilot</strong> = small trial deployments; <strong>live</strong> = public service launched;
+          <strong>planned</strong> = announced/under installation.
+          Markers are ordered left→right by rollout sequence (earlier → later).
+        </div>
+      </div>
+
+      <div class="tm-row">
+        <div class="tm-label">Buses</div>
+        <div class="tm-line">
+          <div class="tm-track"></div>
+          {{#each s2_bus_nodes}}
+          <div class="tm-marker {{state}} {{posClass}}">
+            <span class="tm-dot"></span>
+            <span class="tm-name">{{name}}</span>
+          </div>
+          {{/each}}
+        </div>
+      </div>
+
+      <div class="tm-row">
+        <div class="tm-label">Subways</div>
+        <div class="tm-line">
+          <div class="tm-track"></div>
+          {{#each s2_subway_nodes}}
+          <div class="tm-marker {{state}} {{posClass}}">
+            <span class="tm-dot"></span>
+            <span class="tm-name">{{name}}</span>
+          </div>
+          {{/each}}
+        </div>
+      </div>
+
+      <div class="tm-legend">
+        <span class="dot live"></span> live
+        <span class="dot pilot"></span> pilot
+        <span class="dot planned"></span> planned
+      </div>
+      <div class="tm-caption small">{{s2_tm_caption}}</div>
+    </div>
+
+    <figure class="img-frame">
+      <img src="{{s2_photo_src}}" alt="{{s2_photo_alt}}">
+      <figcaption class="credit">{{s2_photo_credit}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>LTE Rollout & Nationwide Coverage (2011–2013)</h2>
+    <p class="prose">{{s3_p1}}</p>
+    <p class="prose">{{s3_p2}}</p>
+    <p class="prose">{{s3_p3}}</p>
+    <p class="prose">{{s3_p4}}</p>
+    <p class="prose"><strong>Cultural/policy:</strong> {{s3_culture}}</p>
+
+    <p class="small muted map-summary">{{s3_compare_note}}</p>
+
+    <div class="mapcards">
+      {{#each s3_maps}}
+      <div class="mapcard">
+        <div class="map-year">{{year}}</div>
+        <div class="map-figure">
+          <meter class="mtr mtr--lte" min="0" max="100" value="{{coveragePct}}"></meter>
+          <div class="map-label">{{coveragePct}}%</div>
+        </div>
+        <div class="map-note pill pill--lte">{{note}}</div>
+      </div>
+      {{/each}}
+    </div>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Milestones (2004–2013)</h2>
+        <div class="accordion">
+          {{#each milestones}}
+          <details>
+            <summary><strong>{{year}}</strong> — {{title}}</summary>
+            <div class="small">{{desc}}</div>
+          </details>
+          {{/each}}
+        </div>
+
+        <h3>Glossary</h3>
+        <ul class="glossary">
+          {{#each glossary}}
+          <li><strong>{{term}}:</strong> {{desc}}</li>
+          {{/each}}
+        </ul>
+      </div>
+    </section>
+
+    <nav class="page-nav">
+      <a href="index.html" class="prev">← Previous Page</a>
+      <a href="index.html?page=lte-to-5g" class="next">Next Page →</a>
+    </nav>

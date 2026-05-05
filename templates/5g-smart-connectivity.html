@@ -1,0 +1,189 @@
+<div class="page page-three">
+  <section class="hero p3-hero">
+    <div class="hero-media">
+      <img src="{{hero_image}}" alt="{{hero_alt}}" />
+      <div class="hero-overlay">
+        <div class="wrap hero-text">
+          <h1 class="p3-hero-title">{{hero_tagline}}</h1>
+          <p class="sub prose">{{intro}}</p>
+          <div class="credit">{{heroCredit}}</div>
+        </div>
+      </div>
+  </section>
+</div>
+
+
+<section class="p3-block" id="s1">
+  <h2>5G Goes Live (2019–2020)</h2>
+
+  <div class="p3-grid-2">
+    <!-- Left: narrative bullets -->
+    <div>
+      <ul class="p3-bullets">
+        {{#each s1_points}} <li>{{this}}</li> {{/each}}
+      </ul>
+    </div>
+
+    <figure class="p3-card">
+      <img src="{{s1_launch_img}}" alt="{{s1_launch_alt}}" loading="lazy">
+      <figcaption>{{s1_launch_caption}}</figcaption><br>
+      <small class="credit">{{credit}}</small>
+    </figure>
+
+    <figure class="p3-card p3-chart-card">
+      <h3 class="p3-card-title">5G Adoption (2019–2020)</h3>
+      <div class="p3-bars">
+        {{#each s1_adopt}}
+        <div class="p3-bar-row">
+          <span class="year">{{year}}</span>
+          <span class="bar"><i style="--w: {{pct}};"></i></span>
+          <span class="val">{{millions}}M subscribers</span>
+        </div>
+        {{/each}}
+      </div>
+      <p class="p3-note">Rapid take-up: &gt;1M by end-2019; &gt;6M by mid-2020.</p>
+    </figure>
+
+
+    <h3>Timeline (2019–2020)</h3>
+    <ul class="timeline">
+      {{#each s1_timeline}}
+      <li class="timeline-item">
+        <span class="year">{{year}}</span>
+        <span class="content">{{label}}</span>
+      </li>
+      {{/each}}
+    </ul>
+</section>
+
+<section class="p3-block p3-block-alt" id="s2">
+  <h2>Public Connectivity Rollout (2020–2022)</h2>
+
+  <div class="p3-grid-2">
+    <div>
+      <ul class="p3-bullets">
+        {{#each s2_points}}<li>{{this}}</li>{{/each}}
+      </ul>
+
+      <div class="p3-card p3-callout">
+        <h3 class="p3-card-title">Cultural angle</h3>
+        <ul class="p3-card-list">
+          {{#each s2_cultural}}<li>{{this}}</li>{{/each}}
+        </ul>
+      </div>
+    </div>
+
+    <div class="p3-media-row s2-grid">
+      <figure class="p3-figure p3-card s2-img">
+        <img src="{{s2_map_img}}" alt="{{s2_map_alt}}" loading="lazy">
+        <figcaption>{{s2_map_caption}}</figcaption><br>
+        <small class="credit">{{s2_map_credit}}</small>
+      </figure>
+
+      <figure class="p3-figure p3-card s2-img">
+        <img src="{{s2_vr_img}}" alt="{{s2_vr_alt}}" loading="lazy">
+        <figcaption>{{s2_vr_caption}}</figcaption><br>
+        <small class="credit">{{s2_vr_credit}}</small>
+      </figure>
+
+      <figure class="p3-card p3-chart-card s2-chart">
+        <figcaption>
+          <h3>Investment: 5G vs LTE</h3>
+        </figcaption>
+
+        <div class="p3-legend">
+          <span class="sw sw-lte"></span> LTE (Capex)
+          <span class="gap"></span>
+          <span class="sw sw-5g"></span> 5G (Capex)
+        </div>
+
+        <div class="p3-bars p3-bars-compare">
+          {{#each s2_invest}}
+          <div class="p3-bar-row">
+            <span class="label">{{label}}</span>
+            <svg class="p3-svgbars" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+              <rect x="0" y="0" width="100" height="10" fill="#f1f4f8" rx="5" />
+              <rect x="0" y="0" width="{{lte_pct}}%" height="10" fill="#9db7d5" rx="5" />
+              <rect x="{{g5_x_pct}}%" y="0" width="{{g5_pct}}%" height="10" fill="#4da3d9" rx="5" />
+            </svg>
+            <span class="vals"><i class="lte">{{lte_val}}</i> / <i class="g5">{{g5_val}}</i></span>
+          </div>
+          {{/each}}
+        </div>
+      </figure>
+    </div>
+
+
+    <div>
+      <h3>Timeline (2020–2022)</h3>
+      <ul class="timeline">
+        {{#each s2_timeline}}
+        <li class="timeline-item">
+          <span class="year">{{year}}</span>
+          <span class="content">{{label}}</span>
+        </li>
+        {{/each}}
+      </ul>
+    </div>
+</section>
+
+<section class="p3-block" id="s3">
+  <h2>Integrated Urban Services (2023–2025 target)</h2>
+
+  <div class="p3-grid-2">
+    <div>
+      <ul class="p3-bullets">
+        {{#each s3_points}} <li>{{this}}</li> {{/each}}
+      </ul>
+
+    </div>
+
+    <figure class="p3-card">
+      <img src="{{s3_launch_img}}" alt="{{s3_launch_alt}}" loading="lazy">
+      <figcaption>{{s3_launch_caption}}</figcaption><br>
+      <small class="credit">{{s3_launch_credits}}</small>
+    </figure>
+
+    <figure class="p3-card p3-chart-card">
+      <h3 class="p3-card-title">Integration Progress (2023–2025)</h3>
+      <div class="p3-bars">
+        {{#each s3_adopt}}
+        <div class="p3-bar-row">
+          <span class="year">{{year}}</span>
+          <span class="bar"><i style="--w: {{pct}};"></i></span>
+          <span class="val">{{metric}}</span>
+        </div>
+        {{/each}}
+      </div>
+      <p class="p3-note">Rapid take-up: &gt;1M by end-2019; &gt;6M by mid-2020.</p>
+    </figure>
+
+
+
+    <h3>Timeline (2023–2025)</h3>
+    <ul class="timeline">
+      {{#each s3_timeline}}
+      <li class="timeline-item">
+        <span class="year">{{year}}</span>
+        <span class="content">{{label}}</span>
+      </li>
+      {{/each}}
+    </ul>
+</section>
+<section class="section">
+  <div class="wrap">
+    <h2 class="h2">Glossary</h2>
+    <dlv class="glossary grid">
+      {{#each glossary}}
+      <dt>{{term}}</dt>
+      <dd>{{definition}}</dd>
+      {{/each}}
+    </dlv>
+  </div>
+</section>
+
+
+<nav class="page-nav">
+  <a href="index.html?page=lte-to-5g" class="prev">← Previous Page</a>
+  <span></span>
+</nav>

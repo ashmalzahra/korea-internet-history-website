@@ -1,0 +1,132 @@
+{"hero_image": "images/p3-hero.webp",
+  "hero_alt": "Korea LTE to 5G journey",
+  "heroCredit": "Dreamstime / Nursyarif Sabidi",
+  "hero_tagline": "The Road to 5G",
+
+  "intro": "Between 2013 and 2020, South Korea transformed LTE dominance into the springboard for the world’s first 5G era — redefining culture, industry, and everyday life.",
+
+  "s1_points": [
+    "On April 3, 2019, Korea became the first country worldwide to launch commercial 5G.",
+    "Carriers (SK Telecom, KT, LG U+) competed with celebrity endorsements and exclusive 5G content bundles.",
+    "By end-2019, Korea had ≈4.67 million 5G subscribers; by April 2020 ≈6.34 million, and ≈7.86 million by end-July 2020.",
+    "5G coverage reached roughly 90% of the population by mid-2020 as NR sites densified across major metros and transport corridors.",
+    "Use cases: ultra-low latency gaming, 4K/8K streaming, and enterprise IoT pilots in factories and healthcare.",
+    "Symbolically, Korea proved its dominance in the global telecom race."
+  ],
+
+  "s1_launch_img": "images/5g-launch-showcase.jpg",
+  "s1_launch_alt": "Launch day promotional photo with celebrities",
+  "s1_launch_caption": "Launch day fanfare from the three carriers.",
+  "credit": "SK Telecom's 5G service, in Seoul April 3, 2019",
+
+"s1_adopt": [
+  { "year": "2019", "pct": "60%", "millions": 4.67 },
+  { "year": "Apr 2020", "pct": "80%", "millions": 6.34 }
+],
+
+  "s1_timeline": [
+    { "year": "2019", "label": "World’s first nationwide 5G launch." },
+    { "year": "2020", "label": "5G subscribers pass 6M; early enterprise pilots." }
+  ],
+
+  "s2_points": [
+    "Municipal programs extend free/public Wi‑Fi along transit corridors, parks and civic venues (S‑Net).",
+    "‘Smart poles’ bundle 5G radios, Wi‑Fi, CCTV, sensors and SOS/PA into one maintainable street asset.",
+    "Densified clusters in CBDs/venues improve median latency and real‑world QoS."
+  ],
+  "s2_cultural": [
+    "‘Wi‑Fi everywhere’ becomes normal: commuters, students and tourists benefit.",
+    "Public demos shift from wow‑factor to everyday utility."
+  ],
+  "s2_map_img": "images/smart-shelter.png",
+  "s2_map_alt": "Bus corridor with 5G/Wi‑Fi signage",
+  "s2_map_caption": "Public connectivity across transport corridors scales citywide.",
+  "s2_map_credit": "OECD OPSI",
+  "s2_vr_img": "images/S-Poles.jpg",
+  "s2_vr_alt": "Smart pole / public network infrastructure",
+  "s2_vr_caption": "Smart poles concentrate radios, power and safety functions.",
+  "s2_vr_credit": "Inceptive Mind coverage of Seoul’s smart pole pilot",
+  "s2_invest": [
+    {
+      "label": "2020",
+      "lte_val": 40,
+      "lte_pct": 40,
+      "g5_val": 60,
+      "g5_pct": 60,
+      "g5_x_pct": 40
+    },
+    {
+      "label": "2022",
+      "lte_val": 30,
+      "lte_pct": 30,
+      "g5_val": 70,
+      "g5_pct": 70,
+      "g5_x_pct": 30
+    }
+  ],
+  "s2_timeline": [
+    {
+      "year": "2020",
+      "label": "S‑Net expands free city Wi‑Fi; first ‘smart pole’ corridors."
+    },
+    {
+      "year": "2021",
+      "label": "5G clusters densify around venues and CBDs; better handover."
+    },
+    {
+      "year": "2022",
+      "label": "Target citywide public Wi‑Fi announced/approaches completion."
+    }
+  ],
+  "s3_points": [
+    "5G underpins urban systems: mobility (V2X), safety (CCTV analytics), and energy/environment sensors.",
+    "Edge nodes/backhaul support Digital Twin pilots for traffic and urban planning.",
+    "Policy horizon: full 5G integration across core services by 2025."
+  ],
+ 
+  "s3_launch_img": "images/Incheon-digital.jpg",
+  "s3_launch_alt": "Incheon digital twin dashboard showing real-time urban systems and planning overlays",
+  "s3_launch_caption": "Incheon’s GIS-based digital twin integrates mobility, safety, and environmental data for smart city management.",
+  "s3_launch_credits": "Esri / Incheon Metropolitan City (ArcUser, 2021)",
+  "s3_adopt": [
+    {
+      "year": 2023,
+      "pct": 70,
+      "metric": "pilot corridors"
+    },
+    {
+      "year": 2024,
+      "pct": 85,
+      "metric": "expanded districts"
+    },
+    {
+      "year": 2025,
+      "pct": 95,
+      "metric": "citywide integration (target)"
+    }
+  ],
+  "s3_timeline": [
+    {
+      "year": "2023",
+      "label": "Digital Twin pilots, connected corridors expand."
+    },
+    {
+      "year": "2025",
+      "label": "Full 5G urban integration target across mobility/safety/energy."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "S‑Net",
+      "definition": "Seoul’s program for public Wi‑Fi coverage and smart street infrastructure."
+    },
+    {
+      "term": "Smart Pole",
+      "definition": "Street asset combining 5G/Wi‑Fi radios, CCTV, sensors and SOS/PA."
+    },
+    {
+      "term": "Digital Twin",
+      "definition": "Live, data‑driven model used for urban planning and operations."
+    }
+  ]
+}

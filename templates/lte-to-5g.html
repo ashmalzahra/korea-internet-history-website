@@ -1,0 +1,256 @@
+<section class="hero" style="background-image:url('{{heroImage}}')">
+  <div class="overlay">
+    <div class="wrap hero-text">
+      <h1>LTE Peak → 5G (2013–2019)</h1>
+      <p class="sub prose">{{intro}}</p>
+      <div class="credit">{{heroCredit}}</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="s1">
+  <div class="wrap">
+    <h2 class="h2">LTE at its Peak (2013–2016)</h2>
+    {{#each s1_paragraphs}}<p class="prose">{{this}}</p>{{/each}}
+
+    <aside class="p2-leadercard">
+      <div class="lc-title">{{s1_leader_title}}</div>
+      <p class="lc-desc">{{s1_leader_desc}}</p>
+      <div class="lc-badges">
+        {{#each s1_leader_badges}}<span class="lc-badge">{{this}}</span>{{/each}}
+      </div>
+      <p class="lc-foot">{{s1_leader_footnote}}</p>
+    </aside>
+
+    <div class="p2-collage-grid">
+      {{#each s1_collage}}
+      <figure class="p2-coll {{cls}}">
+        <div class="video-wrapper">
+          <iframe src="{{src}}" title="{{alt}}" frameborder="0"
+            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+            allowfullscreen loading="lazy">
+          </iframe>
+        </div>
+
+        <img src="{{src}}" alt="{{alt}}" loading="lazy">
+
+        <figcaption>
+          <span class="cap">{{caption}}</span>
+          {{#if credits}}<span class="credits">{{credits}}</span>{{/if}}
+        </figcaption>
+      </figure>
+      {{/each}}
+    </div>
+
+
+    <div class="p2-device-row">
+      <button class="p2-hbtn" data-target="p2-devices" data-dir="-1" aria-label="Scroll left">‹</button>
+      <div class="p2-devices p2-hstrip" id="p2-devices">
+        {{#each s1_devices}}
+        <div class="p2-device-chip">
+          <img src="{{thumb}}" alt="{{name}}">
+          <div class="txt"><strong>{{year}}</strong> — {{name}}</div>
+        </div>
+        {{/each}}
+      </div>
+      <button class="p2-hbtn" data-target="p2-devices" data-dir="1" aria-label="Scroll right">›</button>
+    </div>
+
+    <div class="p2-tline" aria-label="LTE peak timeline 2013–2015">
+      <div class="rail"></div>
+      <div class="ticks">
+        {{#each s1_ticks}}<span class="tick">{{this}}</span>{{/each}}
+      </div>
+      <div class="marks">
+        {{#each s1_timeline}}
+        <div class="mark {{posClass}}">
+          <span class="pin"></span>
+          <span class="dot"></span>
+          <div class="label">{{label}}</div>
+        </div>
+        {{/each}}
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="s2">
+  <div class="wrap">
+    <h2 class="h2">From LTE-A to Pre-5G (2016–2018)</h2>
+    {{#each s2_paragraphs}}<p class="prose">{{this}}</p>{{/each}}
+
+    <div class="p2-strip-row">
+      <button class="p2-hbtn" data-target="p2-olympics" data-dir="-1" aria-label="Scroll left">‹</button>
+      <div class="p2-strip p2-hstrip" id="p2-olympics">
+        {{#each s2_thumbs}}
+        <figure class="p2-thumb" data-caption="{{caption}}">
+          <img src="{{src}}" alt="{{alt}}" loading="lazy">
+          <figcaption>
+            {{caption}}<br>
+            <small class="credit">{{credit}}</small>
+          </figcaption>
+
+        </figure>
+        {{/each}}
+      </div>
+      <button class="p2-hbtn" data-target="p2-olympics" data-dir="1" aria-label="Scroll right">›</button>
+    </div>
+
+    <div class="p2-compare" id="p2-olympics-slider" aria-label="Olympics demo video">
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube-nocookie.com/embed/1KZyZt2svOA?start=9&rel=0&modestbranding=1&playsinline=1"
+          title="PyeongChang pre-5G demos — YouTube" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </div>
+    </div>
+
+    <div class="p2-latency card" aria-label="Illustrative latency comparison">
+      <div class="p2-latency-head">
+        <strong>End-to-end latency (ms)</strong>
+      </div>
+
+      <div class="p2-lrow">
+        <span class="badge badge-lte">LTE, mid-2010s (typical)</span>
+        <div class="bar">
+          <meter class="lat-mtr lat-lte" min="0" max="{{s2_latency_axis}}" value="{{s2_latency_lteMs}}"></meter>
+        </div>
+        <span class="val">{{s2_latency_lteMs}} ms</span>
+      </div>
+
+      <div class="p2-lrow">
+        <span class="badge badge-trial">Pre-5G trials (PyeongChang 2018)</span>
+        <div class="bar">
+          <meter class="lat-mtr lat-trial" min="0" max="{{s2_latency_axis}}" value="{{s2_latency_trialMs}}"></meter>
+        </div>
+        <span class="val">{{s2_latency_trialMs}} ms</span>
+      </div>
+
+    </div>
+
+    <div class="p2-tline" aria-label="Pre-5G timeline 2016–2018">
+      <div class="rail"></div>
+      <div class="ticks">
+        {{#each s2_ticks}}<span class="tick">{{this}}</span>{{/each}}
+      </div>
+      <div class="marks">
+        {{#each s2_timeline}}
+        <div class="mark {{posClass}}">
+          <span class="pin"></span>
+          <span class="dot"></span>
+          <div class="label">{{label}}</div>
+        </div>
+        {{/each}}
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="s3">
+  <div class="wrap">
+    <h2 class="h2">The Launch Moment (2019)</h2>
+    {{#each s3_paragraphs}}<p class="prose">{{this}}</p>{{/each}}
+
+    <div class="p2-grid-2">
+      <figure class="p2-card">
+        <img src="{{s3_press_img}}" alt="{{s3_press_alt}}">
+
+        <figcaption>
+          “Switch-on” moment, April 2019<br>
+          <small class="credit">{{s3_press_credit}}</small>
+        </figcaption>
+      </figure>
+
+      <figure class="p2-card">
+        <img src="{{s3_device_img}}" alt="{{s3_device_alt}}">
+        <figcaption>First-wave 5G handset (2019) <br>
+          <small class="credit">{{s3_device_credit}}</small>
+        </figcaption>
+      </figure>
+    </div>
+
+    <section class="p2-coverage emphasis">
+      <header class="cov-head">
+        <h3>Coverage growth</h3>
+      </header>
+
+      <div class="p2-card p2-stepper" id="p2-coverage">
+        <button class="nav prev" type="button" aria-label="Previous">‹</button>
+        <div class="viewport">
+          {{#each coverage_frames}}
+          <figure class="frame">
+            <img src="{{src}}" alt="{{alt}}">
+            <figcaption class="small">{{caption}}
+              {{credit}}
+            </figcaption>
+          </figure>
+          {{/each}}
+        </div>
+        <button class="nav next" type="button" aria-label="Next">›</button>
+        <div class="dots">
+          {{#each coverage_frames}}<span class="dot"></span>{{/each}}
+        </div>
+      </div>
+
+      <div class="p2-mini-map" aria-label="2019 initial 5G districts (schematic)">
+        <svg viewBox="0 0 360 200" role="img" aria-label="Schematic map of Korea with launch cities">
+          <path d="M85,25 C50,55 48,95 70,130 C95,170 150,185 210,170 C270,155 305,120 305,75
+                 C300,45 270,25 230,20 C175,15 120,10 85,25 Z" fill="#f6f7fb" stroke="#e6e8ec" />
+          <g class="city" transform="translate(185,60)">
+            <circle r="5" fill="#cc3344" /><text x="8" y="4" font-size="12">Seoul</text>
+          </g>
+          <g class="city" transform="translate(175,105)">
+            <circle r="5" fill="#cc3344" /><text x="8" y="4" font-size="12">Daejeon</text>
+          </g>
+          <g class="city" transform="translate(225,130)">
+            <circle r="5" fill="#cc3344" /><text x="8" y="4" font-size="12">Daegu</text>
+          </g>
+          <g class="city" transform="translate(245,150)">
+            <circle r="5" fill="#cc3344" /><text x="8" y="4" font-size="12">Busan</text>
+          </g>
+          <g class="city" transform="translate(145,135)">
+            <circle r="5" fill="#cc3344" /><text x="8" y="4" font-size="12">Gwangju</text>
+          </g>
+        </svg>
+        <p class="legend small">2019 initial launch districts (schematic): Seoul, Busan, Daegu, Gwangju, Daejeon.</p>
+      </div>
+    </section>
+
+    <div class="p2-tline one" aria-label="2019 launch">
+      <div class="rail"></div>
+      <div class="ticks">
+        {{#each s3_ticks}}<span class="tick">{{this}}</span>{{/each}}
+      </div>
+      <div class="marks">
+        {{#each s3_timeline}}
+        <div class="mark {{posClass}}">
+          <span class="pin"></span>
+          <span class="dot"></span>
+          <div class="label">{{label}}</div>
+        </div>
+        {{/each}}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="h2">Glossary</h2>
+    <dl class="glossary grid">
+      {{#each glossary}}
+      <dt>{{term}}</dt>
+      <dd>{{definition}}</dd>
+      {{/each}}
+    </dl>
+  </div>
+</section>
+
+<nav class="page-nav">
+  <a href="index.html?page=broadband-to-lte" class="prev">← Previous Page</a>
+  <a href="index.html?page=5g-smart-connectivity" class="next">Next Page →</a>
+</nav>

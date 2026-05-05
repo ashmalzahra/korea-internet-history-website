@@ -1,0 +1,117 @@
+{
+  "loaded": true,
+  "intro": "From LTE-A to 5G: a nation on the move—subways streaming, stadiums going 360°, and a 2019 commercial 5G switch-on that set a new global marker.",
+  "heroImage": "images/subway-commuters.jpg",
+  "heroAlt": "Seoul subway commuters on smartphones",
+  "heroCredit": "Photo by Liam Burnett-Blue on Unsplash",
+
+  "s1_paragraphs": [
+    "By 2013, LTE had reached nearly everyone; the next three years saw aggressive LTE-A upgrades—carrier aggregation (CA), 4×4 MIMO, and 256-QAM—to push speeds and capacity in dense urban zones.",
+  "Coverage went deeper: tunnels, subways, basements, campuses, and stadiums. Metro densification and seamless handovers (VoLTE + optimized antenna systems) made commutes feel wired.",
+  "The result: top global speed/availability rankings in the mid-2010s. OpenSignal’s 2016 reports placed South Korea among the leaders for LTE download speed and time-on-LTE, reinforcing the idea that “mobile can replace fixed for most needs.”"
+  ],
+
+  "s1_leader_title": "2014–2016: Consistently at/near #1 globally",
+  "s1_leader_desc": "Independent mid-2010s studies (e.g., OpenSignal 2016) ranked South Korea among the top countries for LTE download speed and time-on-LTE. Korea repeatedly topped these speed/coverage league tables.",
+  "s1_leader_badges": ["Top LTE download speed","Top LTE availability","Dense-urban reliability"],
+  "s1_leader_footnote": "Summary of mid-2010s industry reports (e.g., speed & availability studies).",
+
+  "s1_collage": [
+  {
+    "cls": "a video",
+    "src": "https://player.vimeo.com/video/155479521?h=f37a0652cb",
+    "alt": "Subway platform APs — ETRI",
+    "caption": "Subway Platform APs (ETRI)"
+  },
+  {
+    "cls": "b image",
+    "src": "images/ceiling-panel.jpg",
+    "alt": "Ceiling AP in mall",
+    "caption": "Ceiling Panel in Mall Megabox Cinema Lobby",
+    "credits": "CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "cls": "c image",
+    "src": "images/stadium-pods.webp",
+    "alt": "Stadium antenna pods",
+    "caption": "Stadium antenna pods",
+    "credits": "On Air Solutions blog - Directional antennas installed in a stadium on ceiling tile"
+  }
+],
+
+  "s1_devices": [
+    { "year": "2013", "name": "Galaxy S4 LTE-A", "thumb": "images/galaxy-s4-lte-a.jpg" },
+    { "year": "2013", "name": "LG G2 LTE-A",     "thumb": "images/lg-g2.jpg" },
+    { "year": "2014", "name": "Galaxy S5 LTE-A", "thumb": "images/galaxy-s5.jpg" },
+    { "year": "2014", "name": "Galaxy Note 4 LTE-A", "thumb": "images/galaxy-note-4.webp" },
+    { "year": "2015", "name": "LG G4 LTE",       "thumb": "images/lg-g4.jpg" },
+    { "year": "2015", "name": "Galaxy S6 LTE-A", "thumb": "images/galaxy-s6.jpg" },
+    { "year": "2015", "name": "Galaxy Note 5 LTE", "thumb": "images/galaxy-note-5.jpg" },
+    { "year": "2016", "name": "Galaxy S7 LTE-A", "thumb": "images/galaxy-s7-lte.jpg" },
+    { "year": "2016", "name": "LG V20 (LTE)",    "thumb": "images/lg-v20.jpg" }
+  ],
+
+  "s1_ticks": ["2013","2014","2015"],
+  "s1_timeline": [
+    { "year": "2013", "label": "LTE-A rolls out across major metros", "posClass": "pos-2014" },
+    { "year": "2014", "label": "Multi-carrier aggregation normalised", "posClass": "pos-2015" },
+    { "year": "2015", "label": "LTE speeds lead global rankings", "posClass": "pos-2016" }
+  ],
+
+  "s2_paragraphs": [
+    "2016–2017 focused on capacity at scale: denser site grids, 4×4 MIMO, and smarter scheduling made rush-hour performance feel stable. Operators experimented with edge compute near venues to lower latency for live video and gaming.",
+    "In 2018, the PyeongChang Winter Olympics became a public testbed for 5G: spectators tried multi-angle 4K/8K and 360° video, VR viewing booths, and connected transit demos. Trials revealed two big shifts—lower, more stable latency and consistent uplinks in crowded spaces—hinting at use-cases that LTE alone struggled to serve."
+  ],
+
+  "s2_thumbs": [
+    { "src": "images/360-camera.jpg", "alt": "360° cameras", "caption": "360° cameras", "credit": "360° Live (via IEEE Spectrum)" },
+    { "src": "images/vr-viewing-booth.jpg", "alt": "VR viewing booths", "caption": "VR viewing booths", "credit": "Samsung Global Newsroom" },
+    { "src": "images/5g-demo-bus.webp", "alt": "Connected shuttle", "caption": "Connected shuttle",  "credit": "Emilio Calvanese Strinati / 5G Champion (via IEEE Spectrum)" },
+    { "src": "images/edge-compute-rack.jpg", "alt": "Edge compute racks", "caption": "Edge compute near venues",  "credit": "Jan Kruger / Getty Images for KT" },
+    { "src": "images/img-syncview.jpg", "alt": "Multi-angle ultra-HD feeds", "caption": "Multi-angle ultra-HD feeds", "credit": "KT Corp — Sync View" },
+    { "src": "images/hand-over-zone.jpg", "alt": "Handover zones", "caption": "Dense handover zones", "credit": "Office of Rep. Kim Young-ju, via ZDNet Korea (editorial)"}
+  ],
+
+  "s2_latency_axis": 50,
+  "s2_latency_lteMs": 45,
+  "s2_latency_trialMs": 20,
+  "s2_latency_ticks": [0,25,50],
+
+  "s2_ticks": ["2016","2017","2018"],
+  "s2_timeline": [
+    { "year": "2016", "label": "Denser site grids & scheduling for rush-hour stability", "posClass": "pos-2016" },
+    { "year": "2017", "label": "4×4 MIMO rolls wider; capacity at scale", "posClass": "pos-2017" },
+    { "year": "2018", "label": "PyeongChang trials: immersive media + low-latency use-cases", "posClass": "pos-2018" }
+  ],
+
+  "s3_paragraphs": [
+    "In April 2019, South Korea moved from trials to the first nationwide commercial 5G launch—built on years of LTE densification, spectrum policy, and device readiness.",
+    "Early rollouts focused on mid-band for a coverage/capacity balance, with mmWave showcase zones. New devices positioned 5G as beyond speed: cloud gaming, AR navigation, ultra-HD streaming, and enterprise pilots."
+  ],
+  "s3_press_img": "images/press-img.jpg",
+  "s3_press_alt": "5G switch-on press motif",
+  "s3_press_credit": "SK Telecom — “SK Telecom Announces the World’s First 5G Smartphone Subscribers” (press photo)",
+  "s3_device_img": "images/5g-handset.jpg",
+  "s3_device_alt": "First-wave 5G handset silhouette",
+  "s3_device_credit": "SK Telecom shop during a launch event in Seoul on April 5, 2019. —AFP",
+
+  "coverage_frames": [
+    { "src": "images/LTE-baseline.png", "alt": "2013 LTE baseline", "caption": "2013 — LTE baseline across major metros", "credit": "(SK Telecom Annual Report 2013)" },
+    { "src": "images/2016-lte.png", "alt": "2016 densified LTE", "caption": "2016 — Densified LTE", "credit": "(OpenSignal, State of LTE (Nov 2016) – South Korea LTE availability.)" }
+  ],
+
+  "s3_ticks": ["2019"],
+  "s3_timeline": [
+    { "year": "2019", "label": "Nationwide 5G launch (commercial)", "posClass": "pos-mid" }
+  ],
+
+  "glossary": [
+    { "term": "Carrier Aggregation (CA)", "definition": "Combining multiple spectrum bands for a fatter data pipe." },
+    { "term": "VoLTE", "definition": "Voice over LTE; calls run as data, enabling quicker setup and HD voice." },
+    { "term": "4×4 MIMO", "definition": "More antennas to increase throughput and reliability." },
+    { "term": "Massive MIMO", "definition": "Large antenna arrays boosting spectral efficiency in dense zones." },
+    { "term": "Edge Computing (MEC)", "definition": "Processing data near users for lower latency." },
+    { "term": "Mid-band vs mmWave", "definition": "Mid-band balances reach/speed; mmWave offers extreme speeds over short ranges." },
+    { "term": "NSA / SA", "definition": "Non-standalone 5G anchored on LTE vs standalone 5G core." }
+  ]
+}

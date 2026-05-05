@@ -1,0 +1,100 @@
+<section class="hero" style="background-image:url('{{heroImage}}')">
+  <div class="overlay">
+    <div class="wrap hero-text">
+      <h1>{{headline}}</h1>
+      <p class="sub prose">{{subheading}}</p>
+      <p class="hook prose">Two decades ago, South Korea was already ahead of the world in fixed‑line broadband. Today,
+        it stands as the first nation to achieve nationwide 5G coverage, paving the way for smart cities and
+        next‑generation connectivity.</p>
+      <div class="cta-row">
+        {{#each ctas}}<a href="{{href}}" class="cta">{{label}}</a>{{/each}}
+      </div>
+      <div class="credit">{{heroCredit}}</div>
+    </div>
+  </div>
+</section>
+
+<section id="stats" class="section">
+  <div class="wrap">
+    <h2>Key Stats</h2>
+    <ul class="cards">
+      {{#each stats}}
+      <li class="card">
+        <h3>{{title}}</h3>
+        <p class="big"><span class="val">{{value}}</span> <span class="muted">({{year}})</span></p>
+
+        {{#if isPct}}
+        <meter class="stat-meter" min="0" max="100" value="{{valueNum}}" aria-label="{{title}}"></meter>
+        {{/if}}
+        {{#if isPer100}}
+        <meter class="stat-meter" min="0" max="200" value="{{valueNum}}" aria-label="{{title}}"></meter>
+        {{/if}}
+        {{#if isPopulation}}
+        <meter class="stat-meter" min="0" max="{{popMax}}" value="{{valueNum}}" aria-label="{{title}}"></meter>
+        {{/if}}
+
+        {{#if note}}<p class="note">{{note}}</p>{{/if}}
+      </li>
+      {{/each}}
+    </ul>
+    <p class="spark-note muted">Bars reflect current API values scaled to a sensible maximum.</p>
+  </div>
+</section>
+
+<section id="eras" class="section">
+  <div class="wrap">
+    <h2>The Three Eras (2004–2025)</h2>
+    <div class="grid">
+      {{#each eras}}
+      <a href="{{href}}" class="era">
+        <img src="{{img}}" alt="{{alt}}">
+        <div class="credit img-credit">{{credit}}</div>
+        <div class="era-body">
+          <div class="years">{{years}}</div>
+          <h3>{{title}}</h3>
+          <p class="blurb">{{blurb}}</p>
+          <ul class="points">
+            <li>{{fact1}}</li>
+            <li>{{fact2}}</li>
+            <li>{{fact3}}</li>
+          </ul>
+        </div>
+      </a>
+      {{/each}}
+    </div>
+  </div>
+</section>
+
+<section id="timeline" class="section light">
+  <div class="wrap">
+    <h2>Timeline Highlights</h2>
+
+    <div class="sktl-rail">
+      <ol class="sktl-list" aria-label="Key milestones">
+        {{#each timeline}}
+        <li class="sktl-step">
+          <div class="sktl-circle"><span class="sktl-year">{{year}}</span></div>
+          <p class="sktl-caption">{{label}}</p>
+        </li>
+        {{/each}}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>By the Numbers</h2>
+    <ul class="numbers">
+      {{#each numbers}}<li>
+        <div class="n">{{n}}</div>
+        <div class="cap">{{caption}}</div>
+      </li>{{/each}}
+    </ul>
+  </div>
+</section>
+
+<nav class="page-nav">
+  <span></span>
+  <a href="index.html?page=broadband-to-lte" class="next">Next Page →</a>
+</nav>

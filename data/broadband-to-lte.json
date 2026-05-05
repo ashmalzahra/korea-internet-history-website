@@ -1,0 +1,87 @@
+{
+  "loaded": true,
+  "intro": "Between 2004 and 2013, South Korea evolved from world-leading fixed broadband penetration to near-universal LTE coverage. This page traces the technical build-out, the cultural shift from PC-bangs to smartphones, and the policy choices that kept speeds high and access ubiquitous.",
+  "heroImage": "images/pc-bang-hero.webp",
+  "heroCredit": "Article Image from Fnac’s website",
+
+  "s1_p1": "In 2004, South Korea ranked at the very top of global broadband penetration, averaging more than 25 subscriptions per 100 inhabitants (OECD data).",
+  "s1_p2": "By 2003–2004, over 70% of households had high-speed broadband, driven by competitive ISPs, dense urban housing, and national fiber programs such as the Korea Information Infrastructure (KII) project.",
+  "s1_p3": "Broadband became a cultural identity marker. PC-bangs (internet cafés) turned gaming into a mass social activity and helped normalize high-speed access.",
+  "s1_p4": "Policy dimension: the government viewed broadband as a tool for economic competitiveness and backed initiatives like Cyber Korea 21 to encourage adoption.",
+
+  "s1_photo_src": "images/pc-bang-interior.png",
+  "s1_photo_alt": "Rows of gamers in a Korean PC-bang",
+  "s1_photo_credit": "PC-bang culture helped normalize high-speed access. (Wikimedia Commons)",
+
+  "s2_p1": "The late 2000s marked a pivot to mobility. The iPhone 3GS launched in Korea in November 2009, sparking mass adoption of smartphones.",
+  "s2_p2": "SK Telecom and KT began LTE trials between 2009 and 2010, testing faster data in everyday life.",
+  "s2_p3": "Public Wi-Fi arrived on transit: by late 2009, the Seoul Metropolitan Government introduced Wi-Fi hotspots in buses and subways, signaling ubiquitous connectivity.",
+  "s2_culture1": "The smartphone transformed lifestyles. KakaoTalk (launched 2010) became essential for communication.",
+  "s2_culture2": "By 2010, Koreans were among the earliest adopters globally of always-connected living.",
+
+   "s2_timeline": [
+  {
+    "year": "2008",
+    "title": "App ecosystems mature",
+    "desc": "Feature phones give way to early smartphones; data plans become mainstream."
+  },
+  {
+    "year": "2009",
+    "title": "iPhone 3GS launches + transit Wi-Fi pilots",
+    "desc": "Smartphone adoption spikes; pilot hotspots on buses and subways mark the start of ubiquitous connectivity."
+  },
+  {
+    "year": "2010",
+    "title": "KakaoTalk takes off",
+    "desc": "Always-connected messaging reshapes social interaction."
+  }
+],
+"s2_bus_nodes": [
+  { "name": "Pilot phase", "posClass": "pos-15", "state": "pilot" },
+  { "name": "City lines",  "posClass": "pos-58", "state": "live"  },
+  { "name": "Express",     "posClass": "pos-86", "state": "live"  }
+],
+"s2_subway_nodes": [
+  { "name": "Pilot phase",  "posClass": "pos-18", "state": "pilot"   },
+  { "name": "Seoul Metro",  "posClass": "pos-62", "state": "live"    },
+  { "name": "AREX / others","posClass": "pos-90", "state": "planned" }
+],
+
+  "s2_tm_caption": "Each row shows how public Wi-Fi rolled out along transit: trials (pilot) first, then live service on core routes, with additional lines planned next. Marker positions reflect the rollout order.",
+
+  "s2_photo_src": "images/early-iphone-ad.jpg",
+  "s2_photo_alt": "iPhone-era smartphone closeup",
+  "s2_photo_credit": "Getty Images (photo by Chung Sung‑Jun / Getty Images)",
+
+  "s3_p1": "In July 2011, SK Telecom launched LTE commercially in Seoul; KT and LG U+ followed within a year.",
+  "s3_p2": "Coverage spread at lightning speed. By mid-2012 SK Telecom reported ~99% population coverage; by 2013, near-universal LTE coverage existed across the three carriers.",
+  "s3_p3": "LTE speeds often surpassed fixed broadband, reinforcing Korea’s reputation for unmatched performance.",
+  "s3_p4": "LTE laid the foundation for new industries—from streaming video to mobile-first banking and e-commerce.",
+  "s3_culture": "Everyday life became hyper-connected; government-backed spectrum allocation and carrier competition fueled rapid expansion.",
+  "s3_compare_note": "LTE surged from a small early footprint in 2011 to near-universal population coverage by 2013.",
+
+  "s3_maps": [
+  { "year": "2011", "coveragePct": 28, "note": "Early LTE footprint (Seoul & majors)" },
+  { "year": "2013", "coveragePct": 98, "note": "≈99% population coverage" }
+],
+
+  "s3_photo_src": "images/subway-commuters.jpg",
+  "s3_photo_alt": "Commuter using phone with Seoul skyline",
+  "s3_photo_credit": "‘On-the-go’ usage flourished as LTE blanketed cities. Minseong Kim, CC BY-SA 4.0 (Wikimedia Commons)",
+
+  "milestones": [
+    { "year": "2004", "title": "World-leading broadband penetration", "desc": "Among the highest global rates; fiber backbone expanded through KII." },
+    { "year": "2009", "title": "iPhone 3GS arrives", "desc": "Smartphone adoption accelerates; app ecosystem takes off." },
+    { "year": "2009", "title": "Public Wi-Fi on transit", "desc": "Seoul brings Wi-Fi to buses and subways, normalizing always-online life." },
+    { "year": "2011", "title": "LTE launch in Seoul", "desc": "SK Telecom first, followed by KT and LG U+, marking the start of Korea’s LTE era." },
+    { "year": "2012", "title": "LTE hits ~99% pop. coverage (SKT)", "desc": "SK Telecom reported ~99% population coverage by mid-2012; all three operators were near-universal by 2013." },
+    { "year": "2013", "title": "LTE-A (Advanced) commercial launch", "desc": "SK Telecom launched the world’s first LTE-Advanced service in June 2013 with the Galaxy S4 LTE-A (supporting carrier aggregation). Wider multi-band CA configurations expanded across all operators through 2014." }
+  ],
+  "glossary": [
+    { "term": "PC-bang", "desc": "Korean internet café—rows of gaming PCs; social and competitive spaces that drove broadband demand." },
+    { "term": "KII", "desc": "Korea Information Infrastructure—national program accelerating fiber rollout." },
+    { "term": "LTE", "desc": "Long Term Evolution (4G)—higher throughput and lower latency than 3G." },
+    { "term": "LTE-A", "desc": "LTE-Advanced—evolution of LTE with carrier aggregation for higher peak rates." }
+  ],
+  "closing": "By 2013, LTE was effectively universal. Next: LTE peak and the runway to the world’s first 5G launch."
+}
